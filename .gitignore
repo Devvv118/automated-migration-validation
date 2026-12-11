@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+legacy_configs/
+cloud.db
+*.log
+report.html
